@@ -1,0 +1,4 @@
+.venv/
+catalogo.db
+__pycache__/
+.idea/
